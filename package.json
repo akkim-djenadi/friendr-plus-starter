@@ -1,0 +1,15 @@
+{
+  "name": "friendr-plus-starter",
+  "private": true,
+  "workspaces": [
+    "web",
+    "server"
+  ],
+  "scripts": {
+    "postinstall": "npm --prefix web install && npm --prefix server install",
+    "build": "npm --prefix web run build",
+    "start": "node server/index.js",
+    "dev:web": "npm --prefix web run dev",
+    "dev:server": "npm --prefix server run dev"
+  }
+}
